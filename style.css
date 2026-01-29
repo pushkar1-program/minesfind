@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-size: 40px;
+}
+
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px 0px;
+    /* gap: 10px; */
+    padding: 15px 0px;
+    background-color: rgb(219, 226, 195);
+    gap: 5px;
+    max-height: 100vh;
+}
+
+.game {
+    border: 1px solid black;
+    height: 70vh;
+    width: 70vh;
+    display: grid;
+    /* margin: 20px; */
+    padding: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3,1fr);
+    /* columns: 200px 200px 200px; */
+    /* rows: 200px 200px 200px; */
+    border-radius: 10px;
+    gap: 10px;
+    background-color: rgb(250, 235, 206);
+}
+
+.box {
+    border: 1px solid black;
+    border-radius: 5px;
+    /* margin: 10px; */
+    background-color: white;
+    /* margin: 10px; */
+    min-width: 0;
+    min-height: 0;
+}
+
+.box:hover {
+    transform: scale(1.05);
+    /* background-color: black; */
+}
+
+.message {
+    font-size: 0.8rem;
+}
+
+.button {
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    background-color: rgb(123, 199, 8);
+    cursor: pointer;
+    color: white;
+    border-radius: 10px;
+    /* height: 45px; */
+    border: none;
+    /* max-height: 30px; */
+    font-size: 0.66rem;
+
+}
+
+button:hover {
+    background-color: green;
+}
+.box img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 5px;
+}
